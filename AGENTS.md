@@ -88,7 +88,8 @@ The Features categories, and what belongs in each:
 - **Take and update pictures with [`screenshots/AGENTS.md`](screenshots/AGENTS.md).** It lists how each one was
   made, so an updated one looks the same. A new picture gets an entry there.
 - **Pictures show made-up data only.** Use `example.com` names and invented players. Never a real
-  domain, public IP, token, password or email.
+  domain, public IP, token, password or email. The one exception is the World map picture, which
+  shows a real server's world, and the page says so. The "never" list still applies to it.
 - **No cookies, and one third-party script:** Cloudflare Web Analytics, set in `astro.config.mjs`, which counts
   visits. Don't add any other analytics or third-party requests. Fonts and other scripts are served from the site.
 
