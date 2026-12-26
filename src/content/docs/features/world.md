@@ -6,7 +6,9 @@ description: Look at a map of each planet your players have explored, from your 
 A server's **World** page shows the map of its world, as far as players have revealed it. You don't need to
 join the game, and the server needs no mod.
 
-![Solo's World page: the revealed part of Nauvis, with the map's buttons on the right](../../../assets/world.png)
+![A real server's World page: a large factory on Nauvis, with train tracks around its blocks, a button for each of five planets, and the map's buttons on the right](../../../assets/world.png)
+
+This is a real server's Nauvis, drawn by FSM from its live save.
 
 ## Open it
 
